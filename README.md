@@ -359,10 +359,10 @@ npm run dev
 
 **Hari Alam**
 
-- 🌐 [Portfolio Website](https://Harialam.com)
-- 📧 Email: [Harialam.official@gmail.com](mailto:Harialam.official@gmail.com)
-- 💻 [GitHub](https://github.com/Hari-Alam)
-- 💼 [LinkedIn](https://www.linkedin.com/in/Harialamofficial/)
+- 🌐 [Portfolio Website]()
+- 📧 Email: [haridaschavan18@gmail.com](haridaschavan18@gmail.com)
+- 💻 [GitHub](https://github.com/haridaschavan18)
+- 💼 [LinkedIn]()
 
 ---
 
